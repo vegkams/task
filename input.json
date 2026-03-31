@@ -1,0 +1,6 @@
+{ name: "transcode-1",  duration_ms: 400,  fail_rate: 0.0 }
+{ name: "transcode-2",  duration_ms: 300,  fail_rate: 0.3 }
+{ name: "generate-thumbnail", duration_ms: 150, fail_rate: 0.0 }
+{ name: "upload-asset", duration_ms: 500,  fail_rate: 0.2 }
+{ name: "send-webhook", duration_ms: 200,  fail_rate: 0.5 }
+{ name: "cleanup",      duration_ms: 100,  fail_rate: 0.0 }
